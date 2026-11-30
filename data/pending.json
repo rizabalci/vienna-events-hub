@@ -21226,5 +21226,62 @@
   ],
   "_src": "Songkick Vienna (+1 month)",
   "_found": "2026-11-29"
+ },
+ {
+  "n": "Anna Ullrich",
+  "dt": "2026-12-05",
+  "v": "23:00 · PRATERSTRASSE",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43537725-anna-ullrich-at-praterstrasse",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-11-30"
+ },
+ {
+  "n": "Balanescu Quartet",
+  "dt": "2027-01-15",
+  "v": "19:30 · ORF RadioKulturhaus",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43544824-balanescu-quartet-at-orf-radiokulturhaus",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (2027)",
+  "_found": "2026-11-30"
+ },
+ {
+  "n": "folkshilfe",
+  "dt": "2028-04-22",
+  "v": "Stadthalle Halle D",
+  "c": "concert",
+  "p": "",
+  "u": "stadthalle.com",
+  "eu": "https://www.stadthalle.com/de/events/alle-events/51642/folkshilfe",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "stadthalle"
+  ],
+  "_src": "Wiener Stadthalle (official calendar)",
+  "_found": "2026-11-30"
  }
 ]
