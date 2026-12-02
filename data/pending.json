@@ -21283,5 +21283,43 @@
   ],
   "_src": "Wiener Stadthalle (official calendar)",
   "_found": "2026-11-30"
+ },
+ {
+  "n": "Eskei83",
+  "dt": "2027-01-09",
+  "v": "Flex",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43547404-eskei83-at-flex",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (+1 month)",
+  "_found": "2026-12-02"
+ },
+ {
+  "n": "Dream Theater",
+  "dt": "2027-11-09",
+  "v": "Stadthalle Halle D",
+  "c": "concert",
+  "p": "",
+  "u": "stadthalle.com",
+  "eu": "https://www.stadthalle.com/de/events/alle-events/51644/Dream-Theater",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "stadthalle"
+  ],
+  "_src": "Wiener Stadthalle (official calendar)",
+  "_found": "2026-12-02"
  }
 ]
