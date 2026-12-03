@@ -21321,5 +21321,24 @@
   ],
   "_src": "Wiener Stadthalle (official calendar)",
   "_found": "2026-12-02"
+ },
+ {
+  "n": "LOBODA",
+  "dt": "2027-01-21",
+  "v": "Stadthalle Halle D",
+  "c": "concert",
+  "p": "",
+  "u": "stadthalle.com",
+  "eu": "https://www.stadthalle.com/de/events/alle-events/51648/LOBODA",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "stadthalle"
+  ],
+  "_src": "Wiener Stadthalle (official calendar)",
+  "_found": "2026-12-03"
  }
 ]
