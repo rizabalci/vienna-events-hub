@@ -21891,5 +21891,309 @@
   ],
   "_src": "Wiener Stadthalle (official calendar)",
   "_found": "2026-12-04"
+ },
+ {
+  "n": "Ian Asher",
+  "dt": "2026-12-05",
+  "v": "Praterdome",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43497561-ian-asher-at-praterdome",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-05"
+ },
+ {
+  "n": "The Junction (IT), Scott McCloud, and u.v.m. (AUT)",
+  "dt": "2026-12-07",
+  "v": "20:00 · Café Carina",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43556428-junction-it-at-cafe-carina",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-05"
+ },
+ {
+  "n": "Frodo",
+  "dt": "2026-12-10",
+  "v": "20:00 · Hrvatski Centar | Kroatisches Zentrum",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43539084-frodo-at-hrvatski-centar-kroatisches-zentrum",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-05"
+ },
+ {
+  "n": "Gert Steinbäcker",
+  "dt": "2026-12-10",
+  "v": "Halle D, Wiener Stadthalle",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43424741-gert-steinbacker-at-halle-d-wiener-stadthalle",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-05"
+ },
+ {
+  "n": "Wien",
+  "dt": "2026-12-10",
+  "v": "20:00 · Kramladen",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43328769-wien-at-kramladen",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-05"
+ },
+ {
+  "n": "Eric Prydz",
+  "dt": "2026-12-11",
+  "v": "21:00 · Eventhotel Pyramide",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43404833-eric-prydz-at-eventhotel-pyramide",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-05"
+ },
+ {
+  "n": "Gregory Porter",
+  "dt": "2026-12-11",
+  "v": "21:00 · Großer Saal, Wiener Konzerthaus",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43341618-gregory-porter-at-grosser-saal-wiener-konzerthaus",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-05"
+ },
+ {
+  "n": "Seiler und Speer",
+  "dt": "2026-12-11",
+  "v": "19:30 · Halle D, Wiener Stadthalle",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/42885420-seiler-und-speer-at-halle-d-wiener-stadthalle",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-05"
+ },
+ {
+  "n": "Steve 'n' Seagulls",
+  "dt": "2026-12-11",
+  "v": "20:00 · Flex",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43124124-steve-n-seagulls-at-flex",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-05"
+ },
+ {
+  "n": "Lissi",
+  "dt": "2027-01-10",
+  "v": "Theater Akzent",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43553494-lissi-at-theater-akzent",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (2027)",
+  "_found": "2026-12-05"
+ },
+ {
+  "n": "Gala del Gusto - Eine Genussreise durch Friaul Julisch Venetien 2027",
+  "dt": "2027-01-15",
+  "v": "18:30 · Palais Niederösterreich",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/festivals/3817203-gala-del-gusto-eine-genussreise-durch-friaul-julisch-venetien/id/43557921-gala-del-gusto--eine-genussreise-durch-friaul-julisch-venetien-2027",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (2027)",
+  "_found": "2026-12-05"
+ },
+ {
+  "n": "The Playoff",
+  "dt": "2027-01-15",
+  "v": "Szene Wien",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43555732-playoff-at-szene-wien",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (2027)",
+  "_found": "2026-12-05"
+ },
+ {
+  "n": "Gökhan Özen",
+  "dt": "2027-01-16",
+  "v": "21:00 · Raiffeisen Halle im Gasometer",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43555674-gokhan-ozen-at-raiffeisen-halle-im-gasometer",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (2027)",
+  "_found": "2026-12-05"
+ },
+ {
+  "n": "Agnes Palmisano",
+  "dt": "2027-01-21",
+  "v": "19:30 · Wiener Volksliedwerk",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43553525-agnes-palmisano-at-wiener-volksliedwerk",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (2027)",
+  "_found": "2026-12-05"
+ },
+ {
+  "n": "Jennifer Lopez",
+  "dt": "2027-07-20",
+  "v": "Stadthalle Halle D",
+  "c": "concert",
+  "p": "",
+  "u": "stadthalle.com",
+  "eu": "https://www.stadthalle.com/de/events/alle-events/51650/Jennifer-Lopez",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "stadthalle"
+  ],
+  "_src": "Wiener Stadthalle (official calendar)",
+  "_found": "2026-12-05"
+ },
+ {
+  "n": "BEYOND THE HORIZON - THE SOUNDS OF VANGELIS",
+  "dt": "2027-11-30",
+  "v": "Stadthalle Halle F",
+  "c": "concert",
+  "p": "",
+  "u": "stadthalle.com",
+  "eu": "https://www.stadthalle.com/de/events/alle-events/51652/BEYOND-THE-HORIZON-THE-SOUNDS-OF-VANGELIS",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "stadthalle"
+  ],
+  "_src": "Wiener Stadthalle (official calendar)",
+  "_found": "2026-12-05"
  }
 ]
