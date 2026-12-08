@@ -22594,5 +22594,24 @@
   ],
   "_src": "Wiener Stadthalle (official calendar)",
   "_found": "2026-12-07"
+ },
+ {
+  "n": "Josh Groban",
+  "dt": "2028-04-04",
+  "v": "Stadthalle Halle D",
+  "c": "concert",
+  "p": "",
+  "u": "stadthalle.com",
+  "eu": "https://www.stadthalle.com/de/events/alle-events/51658/Josh-Groban",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "stadthalle"
+  ],
+  "_src": "Wiener Stadthalle (official calendar)",
+  "_found": "2026-12-08"
  }
 ]
