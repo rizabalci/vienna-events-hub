@@ -23753,5 +23753,177 @@
   ],
   "_src": "Songkick Vienna (+2 months)",
   "_found": "2026-12-11"
+ },
+ {
+  "n": "Brudi & Bär",
+  "dt": "2026-12-18",
+  "v": "17:00 · VHS Favoriten/PAHO",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43437625-brudi-and-bar-at-vhs-favoritenpaho",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-12"
+ },
+ {
+  "n": "Der Kleine Prinz",
+  "dt": "2026-12-18",
+  "v": "18:00 · Theater an Der Wien",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43221098-der-kleine-prinz-at-theater-an-der-wien",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick",
+   "series"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-12"
+ },
+ {
+  "n": "Gospel project",
+  "dt": "2026-12-18",
+  "v": "18:00 · Pfarrkirche St. Michael",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43431325-gospel-project-at-pfarrkirche-st-michael",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-12"
+ },
+ {
+  "n": "Hot Pants Road Club",
+  "dt": "2026-12-18",
+  "v": "19:30 · Orpheum Wien",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43292384-hot-pants-road-club-at-orpheum-wien",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-12"
+ },
+ {
+  "n": "Ivo Der Bandit",
+  "dt": "2026-12-18",
+  "v": "20:00 · Club Lucia",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43290040-ivo-der-bandit-at-club-lucia",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-12"
+ },
+ {
+  "n": "Soul Sacrifice",
+  "dt": "2026-12-18",
+  "v": "Szene Wien",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43119141-soul-sacrifice-at-szene-wien",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-12"
+ },
+ {
+  "n": "Melissa Naschenweng",
+  "dt": "2026-12-19",
+  "v": "20:00 · Portofino",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43017835-melissa-naschenweng-at-portofino",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-12"
+ },
+ {
+  "n": "Tonkünstler-orchester Niederösterreich",
+  "dt": "2026-12-19",
+  "v": "19:30 · Stadttheater Wiener Neustadt",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43153760-tonkunstlerorchester-niederosterreich-at-stadttheater-wiener-neustadt",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-12"
+ },
+ {
+  "n": "Wanda",
+  "dt": "2026-12-19",
+  "v": "19:30 · Halle D, Wiener Stadthalle",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/42900321-wanda-at-halle-d-wiener-stadthalle",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-12"
  }
 ]
