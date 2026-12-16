@@ -24248,5 +24248,81 @@
   ],
   "_src": "Songkick Vienna (+2 months)",
   "_found": "2026-12-16"
+ },
+ {
+  "n": "Kořeny",
+  "dt": "2026-12-28",
+  "v": "Mozart-Saal, Wiener Konzerthaus",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43392560-koreny-at-mozartsaal-wiener-konzerthaus",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-16"
+ },
+ {
+  "n": "Konstantin Reymaier",
+  "dt": "2026-12-29",
+  "v": "20:30 · Stephansdom",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43016301-konstantin-reymaier-at-stephansdom",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-16"
+ },
+ {
+  "n": "Cravings",
+  "dt": "2027-01-16",
+  "v": "19:00 · Arena Wien",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43579280-cravings-at-arena-wien",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (2027)",
+  "_found": "2026-12-16"
+ },
+ {
+  "n": "Nimo",
+  "dt": "2027-09-26",
+  "v": "Stadthalle Halle D",
+  "c": "concert",
+  "p": "",
+  "u": "stadthalle.com",
+  "eu": "https://www.stadthalle.com/de/events/alle-events/51160/Nimo",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "stadthalle"
+  ],
+  "_src": "Wiener Stadthalle (official calendar)",
+  "_found": "2026-12-16"
  }
 ]
