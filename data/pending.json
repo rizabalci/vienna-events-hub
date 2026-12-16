@@ -24134,5 +24134,119 @@
   ],
   "_src": "Wiener Stadthalle (official calendar)",
   "_found": "2026-12-14"
+ },
+ {
+  "n": "Axel Zwingenberger",
+  "dt": "2026-12-23",
+  "v": "Stadtsaal",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43031754-axel-zwingenberger-at-stadtsaal",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-16"
+ },
+ {
+  "n": "Ivan Turkalj and Mahan Mirarab",
+  "dt": "2026-12-23",
+  "v": "19:30 · F23",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43473587-ivan-turkalj-at-f23",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-16"
+ },
+ {
+  "n": "A.o.w",
+  "dt": "2026-12-26",
+  "v": "19:15 · Ehrbar Saal",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43504774-aow-at-ehrbar-saal",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-16"
+ },
+ {
+  "n": "Gewürztraminer",
+  "dt": "2026-12-26",
+  "v": "Porgy & Bess",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43560863-gewurztraminer-at-porgy-and-bess",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-16"
+ },
+ {
+  "n": "Jawara",
+  "dt": "2026-12-27",
+  "v": "19:30 · Orpheum Wien",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43295141-jawara-at-orpheum-wien",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-16"
+ },
+ {
+  "n": "Blind Symphony",
+  "dt": "2027-02-12",
+  "v": "17:00 · Ehrbar Saal",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43574099-blind-symphony-at-ehrbar-saal",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (+2 months)",
+  "_found": "2026-12-16"
  }
 ]
