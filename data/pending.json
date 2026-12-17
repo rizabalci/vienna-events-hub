@@ -24324,5 +24324,176 @@
   ],
   "_src": "Wiener Stadthalle (official calendar)",
   "_found": "2026-12-16"
+ },
+ {
+  "n": "A.o.w",
+  "dt": "2026-12-29",
+  "v": "19:15 · Ehrbar Saal",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43504775-aow-at-ehrbar-saal",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-17"
+ },
+ {
+  "n": "Tini Kainrath and Klezmer Reloaded",
+  "dt": "2026-12-29",
+  "v": "19:30 · Mozart-Saal, Wiener Konzerthaus",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43392524-tini-kainrath-at-mozartsaal-wiener-konzerthaus",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-17"
+ },
+ {
+  "n": "Konstantin Reymaier",
+  "dt": "2026-12-30",
+  "v": "20:30 · Stephansdom",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43016302-konstantin-reymaier-at-stephansdom",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-17"
+ },
+ {
+  "n": "Nikolaus Habjan",
+  "dt": "2026-12-30",
+  "v": "15:30 · Mozart-Saal, Wiener Konzerthaus",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43392525-nikolaus-habjan-at-mozartsaal-wiener-konzerthaus",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-17"
+ },
+ {
+  "n": "NHOAH",
+  "dt": "2026-12-31",
+  "v": "22:30 · WUK",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43542199-nhoah-at-wuk",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-17"
+ },
+ {
+  "n": "Thomas Quasthoff",
+  "dt": "2026-12-31",
+  "v": "22:30 · Großer Saal, Wiener Konzerthaus",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43392526-thomas-quasthoff-at-grosser-saal-wiener-konzerthaus",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-17"
+ },
+ {
+  "n": "The Playoff",
+  "dt": "2027-02-06",
+  "v": "Szene Wien",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43555736-playoff-at-szene-wien",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (+2 months)",
+  "_found": "2026-12-17"
+ },
+ {
+  "n": "The Playoff",
+  "dt": "2027-02-12",
+  "v": "Szene Wien",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43555738-playoff-at-szene-wien",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (+2 months)",
+  "_found": "2026-12-17"
+ },
+ {
+  "n": "Die Schlagernacht des Jahres 2027",
+  "dt": "2027-11-05",
+  "v": "Stadthalle Halle D",
+  "c": "concert",
+  "p": "",
+  "u": "stadthalle.com",
+  "eu": "https://www.stadthalle.com/de/events/alle-events/51662/Die-Schlagernacht-des-Jahres-2027",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "stadthalle"
+  ],
+  "_src": "Wiener Stadthalle (official calendar)",
+  "_found": "2026-12-17"
  }
 ]
