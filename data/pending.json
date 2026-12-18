@@ -24495,5 +24495,43 @@
   ],
   "_src": "Wiener Stadthalle (official calendar)",
   "_found": "2026-12-17"
+ },
+ {
+  "n": "Peter Kraus & Mike Kraus",
+  "dt": "2027-05-29",
+  "v": "Stadthalle Halle F",
+  "c": "concert",
+  "p": "",
+  "u": "stadthalle.com",
+  "eu": "https://www.stadthalle.com/de/events/alle-events/51354/Peter-Kraus-amp-Mike-Kraus",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "stadthalle"
+  ],
+  "_src": "Wiener Stadthalle (official calendar)",
+  "_found": "2026-12-18"
+ },
+ {
+  "n": "MINISTRY OF SOUND CLASSICAL",
+  "dt": "2027-11-06",
+  "v": "Stadthalle Halle F",
+  "c": "concert",
+  "p": "",
+  "u": "stadthalle.com",
+  "eu": "https://www.stadthalle.com/de/events/alle-events/51664/MINISTRY-OF-SOUND-CLASSICAL",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "stadthalle"
+  ],
+  "_src": "Wiener Stadthalle (official calendar)",
+  "_found": "2026-12-18"
  }
 ]
