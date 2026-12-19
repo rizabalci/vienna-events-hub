@@ -24533,5 +24533,100 @@
   ],
   "_src": "Wiener Stadthalle (official calendar)",
   "_found": "2026-12-18"
+ },
+ {
+  "n": "Anna Ullrich",
+  "dt": "2026-12-26",
+  "v": "22:00 · Prst",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43581588-anna-ullrich-at-prst",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-19"
+ },
+ {
+  "n": "Brudi & Bär",
+  "dt": "2026-12-31",
+  "v": "Neuer Markt",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43437634-brudi-and-bar-at-neuer-markt",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-19"
+ },
+ {
+  "n": "David Phoenix",
+  "dt": "2026-12-31",
+  "v": "FLUCC",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43554948-david-phoenix-at-flucc",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-19"
+ },
+ {
+  "n": "Helena May",
+  "dt": "2026-12-31",
+  "v": "23:00 · Rathausplatz",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43525300-helena-may-at-rathausplatz",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-19"
+ },
+ {
+  "n": "Wanda 2027",
+  "dt": "2027-12-18",
+  "v": "Stadthalle Halle D",
+  "c": "concert",
+  "p": "",
+  "u": "stadthalle.com",
+  "eu": "https://www.stadthalle.com/de/events/alle-events/51666/Wanda-2027",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "stadthalle"
+  ],
+  "_src": "Wiener Stadthalle (official calendar)",
+  "_found": "2026-12-19"
  }
 ]
