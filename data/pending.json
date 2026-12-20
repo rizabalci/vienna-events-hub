@@ -24628,5 +24628,43 @@
   ],
   "_src": "Wiener Stadthalle (official calendar)",
   "_found": "2026-12-19"
+ },
+ {
+  "n": "Morgan Seatree",
+  "dt": "2027-01-09",
+  "v": "23:00 · Grelle Forelle",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43581471-morgan-seatree-at-grelle-forelle",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-20"
+ },
+ {
+  "n": "Dario Denis Cassiere",
+  "dt": "2027-01-15",
+  "v": "Kulturcafé Henriette",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43580347-dario-denis-cassiere-at-kulturcafe-henriette",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (2027)",
+  "_found": "2026-12-20"
  }
 ]
