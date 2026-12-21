@@ -24666,5 +24666,24 @@
   ],
   "_src": "Songkick Vienna (2027)",
   "_found": "2026-12-20"
+ },
+ {
+  "n": "The Rock Symphony Orchestra",
+  "dt": "2028-02-12",
+  "v": "Stadthalle Halle D",
+  "c": "concert",
+  "p": "",
+  "u": "stadthalle.com",
+  "eu": "https://www.stadthalle.com/de/events/alle-events/51668/The-Rock-Symphony-Orchestra",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "stadthalle"
+  ],
+  "_src": "Wiener Stadthalle (official calendar)",
+  "_found": "2026-12-21"
  }
 ]
