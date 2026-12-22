@@ -24685,5 +24685,24 @@
   ],
   "_src": "Wiener Stadthalle (official calendar)",
   "_found": "2026-12-21"
+ },
+ {
+  "n": "Showcase",
+  "dt": "2027-01-08",
+  "v": "23:00 · dasWERK",
+  "c": "concert",
+  "p": "",
+  "u": "songkick.com",
+  "eu": "https://www.songkick.com/concerts/43588924-showcase-at-daswerk",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "songkick"
+  ],
+  "_src": "Songkick Vienna (upcoming)",
+  "_found": "2026-12-22"
  }
 ]
