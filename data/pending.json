@@ -24704,5 +24704,24 @@
   ],
   "_src": "Songkick Vienna (upcoming)",
   "_found": "2026-12-22"
+ },
+ {
+  "n": "Dr. Michael Tsokos 3.0",
+  "dt": "2028-02-13",
+  "v": "Stadthalle Halle D",
+  "c": "concert",
+  "p": "",
+  "u": "stadthalle.com",
+  "eu": "https://www.stadthalle.com/de/events/alle-events/51671/Dr-Michael-Tsokos-30",
+  "desc": {
+   "en": "",
+   "de": ""
+  },
+  "t": [
+   "feed",
+   "stadthalle"
+  ],
+  "_src": "Wiener Stadthalle (official calendar)",
+  "_found": "2026-12-24"
  }
 ]
